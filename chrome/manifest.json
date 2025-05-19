@@ -2,7 +2,7 @@
   "name": "Anchorer",
   "version": "1.0",
   "description": "Add anchors to headings automatically",
-  "manifest_version": 2,
+  "manifest_version": 3,
   "permissions": [
     "activeTab"
   ],
